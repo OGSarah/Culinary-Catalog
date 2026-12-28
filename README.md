@@ -122,4 +122,4 @@ The full test plan (unit + UI) runs automatically on GitHub Actions for every pu
 
 ## License
 
-Released under the [MIT License](LICENSE). © 2026 SarahUniverse
+Released under the [MIT License](LICENSE). © 2027 SarahUniverse
